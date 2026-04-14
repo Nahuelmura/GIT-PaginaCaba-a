@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cabañas del Bosque - Escapate a la naturaleza y viví una experiencia única en nuestras cabañas rodeadas de bosques y montañas. Reservá ahora.">
+  <meta name="keywords" content="cabañas, turismo, naturaleza, alojamiento, montañas, bosque, vacaciones, escapada">
+  <title>Cabañas del Bosque — Naturaleza, Confort y Aventura</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <!-- Logo -->
+      <a href="#inicio" class="nav-logo" aria-label="Ir al inicio">
+        <div class="nav-logo-icon">🌲</div>
+        <span class="nav-logo-text">Cabañas del Bosque</span>
+      </a>
+
+      <!-- Links de navegación -->
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#cabanas">Cabañas</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto" class="nav-cta">Reservar</a>
+      </div>
+
+      <!-- Hamburguesa (mobile) -->
+      <div class="nav-hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Overlay del menú mobile -->
+  <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero" id="inicio">
+    <!-- Imagen de fondo -->
+    <div class="hero-bg">
+      <img src="img/hero.png" alt="Cabañas en la naturaleza rodeadas de bosques y montañas" loading="eager">
+    </div>
+
+    <!-- Overlay oscuro -->
+    <div class="hero-overlay"></div>
+
+    <!-- Contenido -->
+    <div class="hero-content">
+      <div class="hero-badge">
+        ✦ Temporada 2026 abierta
+      </div>
+      <h1 class="hero-title">
+        Tu refugio en<br>
+        <span>la naturaleza</span>
+      </h1>
+      <p class="hero-subtitle">
+        Descubrí la magia de despertarte entre montañas, bosques y lagos cristalinos. 
+        Viví una experiencia única en nuestras cabañas.
+      </p>
+      <div class="hero-buttons">
+        <a href="#cabanas" class="btn btn-primary" id="hero-cta-reservar">
+          🏡 Reservar ahora
+        </a>
+        <a href="#nosotros" class="btn btn-outline" id="hero-cta-conocer">
+          Conocer más
+        </a>
+      </div>
+    </div>
+
+    <!-- Indicador de scroll -->
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       BENEFICIOS
+       ============================================ -->
+  <section class="benefits" id="beneficios">
+    <div class="container">
+      <div class="benefits-grid">
+        <!-- Beneficio 1 -->
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">🏔️</div>
+          <h4>Ubicación Única</h4>
+          <p>En el corazón de la Patagonia, rodeados de bosques nativos y vistas espectaculares.</p>
+        </div>
+        <!-- Beneficio 2 -->
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">🔥</div>
+          <h4>Confort Total</h4>
+          <p>Calefacción, cocina equipada, Wi-Fi y todo lo necesario para tu estadía perfecta.</p>
+        </div>
+        <!-- Beneficio 3 -->
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">🌿</div>
+          <h4>Eco-Friendly</h4>
+          <p>Energía solar, gestión de residuos y respeto total por el medio ambiente.</p>
+        </div>
+        <!-- Beneficio 4 -->
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">⭐</div>
+          <h4>+500 Reseñas</h4>
+          <p>Más de 500 huéspedes satisfechos nos respaldan con su confianza y 5 estrellas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       QUIÉNES SOMOS
+       ============================================ -->
+  <section class="about" id="nosotros">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Imagen -->
+        <div class="about-image reveal-left">
+          <img src="img/about.png" alt="Familia disfrutando en la cabaña" loading="lazy">
+          <div class="about-image-badge">
+            <span class="number" data-count="15">0+</span>
+            <span class="text">Años de<br>experiencia</span>
+          </div>
+        </div>
+
+        <!-- Texto -->
+        <div class="about-text reveal-right">
+          <span class="section-label">Quiénes Somos</span>
+          <h2 class="section-title">Una historia de pasión por la naturaleza</h2>
+          <p>
+            Somos una familia emprendedora que hace más de 15 años decidió compartir 
+            la belleza de este rincón único del sur argentino. Nuestras cabañas fueron 
+            construidas con maderas de la región, respetando el entorno natural.
+          </p>
+          <p>
+            Cada detalle fue pensado para que tu estadía sea inolvidable: desde la 
+            calidez de la chimenea hasta las vistas panorámicas que te van a dejar 
+            sin palabras.
+          </p>
+
+          <!-- Features -->
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="about-feature-icon">🏕️</span>
+              <span>Cabañas equipadas</span>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🛤️</span>
+              <span>Senderos privados</span>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🍳</span>
+              <span>Desayuno incluido</span>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🐾</span>
+              <span>Pet-friendly</span>
+            </div>
+          </div>
+
+          <a href="#cabanas" class="btn btn-primary" id="about-cta-ver">
+            Ver nuestras cabañas
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CABAÑAS (Productos / Servicios)
+       ============================================ -->
+  <section class="cabins" id="cabanas">
+    <div class="container">
+      <!-- Header -->
+      <div class="cabins-header reveal">
+        <span class="section-label">Nuestras cabañas</span>
+        <h2 class="section-title">Elegí tu escape perfecto</h2>
+        <p class="section-subtitle">
+          Cada cabaña es un mundo aparte, diseñada para que disfrutes de la tranquilidad 
+          y el confort en medio de la naturaleza.
+        </p>
+      </div>
+
+      <!-- Grid de cabañas -->
+      <div class="cabins-grid">
+
+        <!-- Cabaña 1 -->
+        <div class="cabin-card reveal">
+          <div class="cabin-card-image">
+            <img src="img/cabin1.png" alt="Cabaña del Pino - Exterior de la cabaña A-frame" loading="lazy">
+            <span class="cabin-card-tag">Popular</span>
+            <button class="cabin-card-favorite" aria-label="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="cabin-card-body">
+            <h3 class="cabin-card-name">Cabaña del Pino</h3>
+            <p class="cabin-card-desc">
+              Cabaña estilo A-frame con vista al bosque de pinos centenarios. 
+              Ideal para parejas que buscan romance y tranquilidad.
+            </p>
+            <div class="cabin-card-details">
+              <div class="cabin-card-detail">
+                <span>👥</span> 2 personas
+              </div>
+              <div class="cabin-card-detail">
+                <span>🛏️</span> 1 habitación
+              </div>
+              <div class="cabin-card-detail">
+                <span>📐</span> 45 m²
+              </div>
+            </div>
+            <div class="cabin-card-footer">
+              <div class="cabin-card-price">
+                $45.000 <small>/ noche</small>
+              </div>
+              <button class="btn-card" id="btn-cabin-pino">Ver más</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cabaña 2 -->
+        <div class="cabin-card reveal">
+          <div class="cabin-card-image">
+            <img src="img/cabin2.png" alt="Cabaña del Lago - Cabaña frente al lago" loading="lazy">
+            <span class="cabin-card-tag">Destacada</span>
+            <button class="cabin-card-favorite" aria-label="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="cabin-card-body">
+            <h3 class="cabin-card-name">Cabaña del Lago</h3>
+            <p class="cabin-card-desc">
+              Ubicada a orillas del lago cristalino, con muelle privado y kayaks 
+              disponibles. Perfecto para los amantes del agua.
+            </p>
+            <div class="cabin-card-details">
+              <div class="cabin-card-detail">
+                <span>👥</span> 4 personas
+              </div>
+              <div class="cabin-card-detail">
+                <span>🛏️</span> 2 habitaciones
+              </div>
+              <div class="cabin-card-detail">
+                <span>📐</span> 65 m²
+              </div>
+            </div>
+            <div class="cabin-card-footer">
+              <div class="cabin-card-price">
+                $68.000 <small>/ noche</small>
+              </div>
+              <button class="btn-card" id="btn-cabin-lago">Ver más</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cabaña 3 -->
+        <div class="cabin-card reveal">
+          <div class="cabin-card-image">
+            <img src="img/cabin3.png" alt="Cabaña de las Estrellas - Cabaña elevada tipo treehouse" loading="lazy">
+            <span class="cabin-card-tag">Exclusiva</span>
+            <button class="cabin-card-favorite" aria-label="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="cabin-card-body">
+            <h3 class="cabin-card-name">Cabaña de las Estrellas</h3>
+            <p class="cabin-card-desc">
+              Elevada entre los árboles, con techo panorámico para observar las 
+              estrellas. Una experiencia mágica e irrepetible.
+            </p>
+            <div class="cabin-card-details">
+              <div class="cabin-card-detail">
+                <span>👥</span> 2 personas
+              </div>
+              <div class="cabin-card-detail">
+                <span>🛏️</span> 1 habitación
+              </div>
+              <div class="cabin-card-detail">
+                <span>📐</span> 38 m²
+              </div>
+            </div>
+            <div class="cabin-card-footer">
+              <div class="cabin-card-price">
+                $55.000 <small>/ noche</small>
+              </div>
+              <button class="btn-card" id="btn-cabin-estrellas">Ver más</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cabaña 4 -->
+        <div class="cabin-card reveal">
+          <div class="cabin-card-image">
+            <img src="img/cabin4.png" alt="Cabaña Familiar - Cabaña grande con patio" loading="lazy">
+            <span class="cabin-card-tag">Familiar</span>
+            <button class="cabin-card-favorite" aria-label="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="cabin-card-body">
+            <h3 class="cabin-card-name">Cabaña Familiar</h3>
+            <p class="cabin-card-desc">
+              Amplia y acogedora, con espacio de juegos para niños, quincho y 
+              parrilla. La opción ideal para las vacaciones en familia.
+            </p>
+            <div class="cabin-card-details">
+              <div class="cabin-card-detail">
+                <span>👥</span> 6 personas
+              </div>
+              <div class="cabin-card-detail">
+                <span>🛏️</span> 3 habitaciones
+              </div>
+              <div class="cabin-card-detail">
+                <span>📐</span> 90 m²
+              </div>
+            </div>
+            <div class="cabin-card-footer">
+              <div class="cabin-card-price">
+                $85.000 <small>/ noche</small>
+              </div>
+              <button class="btn-card" id="btn-cabin-familiar">Ver más</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TESTIMONIOS
+       ============================================ -->
+  <section class="testimonials" id="testimonios">
+    <div class="container">
+      <!-- Header -->
+      <div class="testimonials-header reveal">
+        <span class="section-label">Testimonios</span>
+        <h2 class="section-title">Lo que dicen nuestros huéspedes</h2>
+        <p class="section-subtitle">
+          Cientos de familias y parejas ya vivieron la experiencia. Estas son sus historias.
+        </p>
+      </div>
+
+      <!-- Grid de testimonios -->
+      <div class="testimonials-grid">
+        <!-- Testimonio 1 -->
+        <div class="testimonial-card reveal">
+          <span class="testimonial-quote">"</span>
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">
+            "Fue la mejor experiencia de nuestras vacaciones. La cabaña del lago es 
+            un sueño, los chicos no querían irse. Sin dudas vamos a volver."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MG</div>
+            <div class="testimonial-info">
+              <h4>María González</h4>
+              <p>Familia de Buenos Aires</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 2 -->
+        <div class="testimonial-card reveal">
+          <span class="testimonial-quote">"</span>
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">
+            "La cabaña de las estrellas es mágica. Nos acostamos mirando el cielo 
+            estrellado y fue una experiencia que no tiene comparación. ¡Imperdible!"
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">LP</div>
+            <div class="testimonial-info">
+              <h4>Lucas Peralta</h4>
+              <p>Pareja de Córdoba</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 3 -->
+        <div class="testimonial-card reveal">
+          <span class="testimonial-quote">"</span>
+          <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">
+            "Atención de primera, cabañas impecables y una naturaleza increíble. 
+            Fuimos en invierno y la chimenea le dio el toque perfecto. Recomendadísimo."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SR</div>
+            <div class="testimonial-info">
+              <h4>Sofía Ramírez</h4>
+              <p>Amigos de Rosario</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACTO
+       ============================================ -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info de contacto -->
+        <div class="contact-info reveal-left">
+          <span class="section-label">Contacto</span>
+          <h2 class="section-title">¿Listo para tu escapada?</h2>
+          <p>
+            Escribinos y te ayudamos a planificar tu estadía ideal. 
+            Estamos a disposición para responder todas tus consultas.
+          </p>
+
+          <!-- Detalles -->
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📍</div>
+            <div>
+              <h4>Ubicación</h4>
+              <p>Ruta 40, Km 2184, Villa La Angostura, Neuquén</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📞</div>
+            <div>
+              <h4>Teléfono</h4>
+              <p>+54 294 456-7890</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>reservas@cabanasdelbosque.com.ar</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">🕐</div>
+            <div>
+              <h4>Horario de atención</h4>
+              <p>Lunes a Domingo, 8:00 - 21:00 hs</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario -->
+        <div class="contact-form reveal-right">
+          <h3>Envianos tu consulta</h3>
+          <p>Completá el formulario y te responderemos a la brevedad.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                <span class="error-msg">Por favor, ingresá tu nombre.</span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="Ej: juan@email.com" required>
+                <span class="error-msg">Ingresá un email válido.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="Ej: +54 294 456-7890">
+              <span class="error-msg">Ingresá un teléfono válido.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Contanos qué fechas te interesan, cuántas personas viajan, etc." required></textarea>
+              <span class="error-msg">El mensaje debe tener al menos 10 caracteres.</span>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary" id="btn-enviar-contacto">
+                📩 Enviar consulta
+              </button>
+            </div>
+
+            <div class="form-success" id="formSuccess">
+              ✅ ¡Tu mensaje fue enviado con éxito! Te responderemos pronto.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Marca -->
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo">
+            <div class="nav-logo-icon">🌲</div>
+            <span class="nav-logo-text">Cabañas del Bosque</span>
+          </a>
+          <p>
+            Tu refugio en la naturaleza. Más de 15 años brindando experiencias únicas 
+            en el corazón de la Patagonia argentina.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+            <a href="#" aria-label="YouTube">🎬</a>
+          </div>
+        </div>
+
+        <!-- Links rápidos -->
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Quiénes Somos</a></li>
+            <li><a href="#cabanas">Nuestras Cabañas</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Servicios -->
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#">Alojamiento</a></li>
+            <li><a href="#">Excursiones</a></li>
+            <li><a href="#">Pesca deportiva</a></li>
+            <li><a href="#">Trekking guiado</a></li>
+            <li><a href="#">Paseos en kayak</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Suscribite para recibir ofertas exclusivas y novedades sobre nuestras cabañas.</p>
+          <div class="footer-newsletter-form">
+            <input type="email" placeholder="Tu email" aria-label="Email para newsletter" id="newsletter-email">
+            <button type="button" aria-label="Suscribirse" id="btn-newsletter">→</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        <p>© 2026 Cabañas del Bosque. Todos los derechos reservados.</p>
+        <div>
+          <a href="#">Política de privacidad</a> · 
+          <a href="#">Términos y condiciones</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
